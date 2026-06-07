@@ -1,0 +1,13 @@
+*.o
+*.d
+*.crf
+*.lnp
+*.axf
+*.htm
+*.dep
+*.build_log.htm
+*.lst
+*.map
+# 顺便把编译生成的各种中间文件夹也顺手过滤掉
+Listings/
+Objects/
