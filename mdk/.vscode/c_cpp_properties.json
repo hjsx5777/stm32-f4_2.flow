@@ -3,13 +3,13 @@
         {
             "name": "stm32f407",
             "includePath": [
-                "d:\\Git\\STM32\\stm32 f4_2.flow\\firmware\\cmsis\\core",
-                "d:\\Git\\STM32\\stm32 f4_2.flow\\firmware\\cmsis\\device",
-                "d:\\Git\\STM32\\stm32 f4_2.flow\\firmware\\driver\\inc",
-                "d:\\Git\\STM32\\stm32 f4_2.flow\\driver",
+                "d:\\Git\\STM32\\stm32f4_2.led_flow\\firmware\\cmsis\\core",
+                "d:\\Git\\STM32\\stm32f4_2.led_flow\\firmware\\cmsis\\device",
+                "d:\\Git\\STM32\\stm32f4_2.led_flow\\firmware\\driver\\inc",
+                "d:\\Git\\STM32\\stm32f4_2.led_flow\\driver",
                 "E:\\Keil 5\\ARM\\ARMCC\\include",
-                "d:\\Git\\STM32\\stm32 f4_2.flow\\app",
-                "d:\\Git\\STM32\\stm32 f4_2.flow\\firmware\\driver\\src"
+                "d:\\Git\\STM32\\stm32f4_2.led_flow\\app",
+                "d:\\Git\\STM32\\stm32f4_2.led_flow\\firmware\\driver\\src"
             ],
             "defines": [
                 "STM32F40_41xxx",
